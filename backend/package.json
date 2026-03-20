@@ -1,0 +1,26 @@
+{
+  "name": "haohaoshuohua-backend",
+  "version": "1.0.0",
+  "description": "好好说话小程序后端服务",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "fun deploy"
+  },
+  "keywords": [
+    "情侣沟通",
+    "AI",
+    "阿里云函数计算"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
